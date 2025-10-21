@@ -1,0 +1,199 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": { "url": "data/std_state.csv" },
+  "title": {
+    "text": "Distribution of Disease Cases by Type",
+    "fontSize": 18,
+    "font": "PT Serif",
+    "anchor": "middle",
+    "dy": -20
+  },
+  "width": 350,
+  "height": 300,
+  "background": "#faf8f3",
+  "params": [
+    {
+      "name": "State_selection",
+      "value": "Malaysia",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Malaysia",
+          "Johor",
+          "Kedah",
+          "Kelantan",
+          "Melaka",
+          "Negeri Sembilan",
+          "Pahang",
+          "Perak",
+          "Perlis",
+          "Pulau Pinang",
+          "Sabah",
+          "Sarawak",
+          "Selangor",
+          "Terengganu",
+          "W.P. Kuala Lumpur",
+          "W.P. Labuan"
+        ],
+        "labels": [
+          "Show All",
+          "Johor",
+          "Kedah",
+          "Kelantan",
+          "Melaka",
+          "Negeri Sembilan",
+          "Pahang",
+          "Perak",
+          "Perlis",
+          "Pulau Pinang",
+          "Sabah",
+          "Sarawak",
+          "Selangor",
+          "Terengganu",
+          "W.P. Kuala Lumpur",
+          "W.P. Labuan"
+        ],
+        "name": "State selection: "
+      }
+    },
+    {
+      "name": "Year_selection",
+      "value": 2022,
+      "bind": {
+        "input": "select",
+        "options": [2017, 2018, 2019, 2020, 2021, 2022],
+        "labels": ["2017", "2018", "2019", "2020", "2021", "2022"],
+        "name": "Year selection: "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.disease != 'Chancroid'"
+    },
+    {
+      "filter": "State_selection == 'Malaysia' ? datum.state == 'Malaysia' : datum.state == State_selection"
+    },
+    {
+      "filter": "year(datum.date) == Year_selection"
+    },
+    {
+      "aggregate": [
+        { "op": "sum", "field": "cases", "as": "cases_by_disease" }
+      ],
+      "groupby": ["disease", "state", "date"]
+    },
+    {
+      "window": [
+        { "op": "sum", "field": "cases_by_disease", "as": "grand_total" }
+      ],
+      "frame": [null, null],
+      "groupby": ["state", "date"]
+    },
+    {
+      "calculate": "datum.cases_by_disease / datum.grand_total * 100",
+      "as": "percentage"
+    }
+  ],
+  "layer": [
+    {
+      "mark": { "type": "arc", "innerRadius": 70 },
+      "encoding": {
+        "theta": {
+          "field": "cases_by_disease",
+          "type": "quantitative",
+          "title": "Cases of Disease"
+        },
+        "color": {
+          "field": "disease",
+          "type": "nominal",
+          "title": "Diseases Type",
+          "scale": {
+            "domain": ["Syphillis", "Gonorrhea", "H.I.V", "AIDS"],
+            "range": ["#a65628", "#f781bf", "#fdb462", "#42f5cb"]
+          }
+        },
+        "tooltip": [
+          { "field": "disease", "type": "nominal", "title": "Disease Type" },
+          {
+            "field": "state",
+            "type": "nominal",
+            "title": "State"
+          },
+          {
+            "field": "date",
+            "timeUnit": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "cases_by_disease",
+            "type": "quantitative",
+            "title": "Cases",
+            "format": ","
+          },
+          {
+            "field": "percentage",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Percentage (%)"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "dy": -6
+      },
+      "encoding": {
+        "text": { "value": "Total Cases:" }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "align": "center",
+        "baseline": "middle",
+        "dy": 11
+      },
+      "transform": [
+        { "filter": "datum.disease != 'Chancroid'" },
+        {
+          "filter": "State_selection == 'Malaysia' ? datum.state == 'Malaysia' : datum.state == State_selection"
+        },
+        {
+          "filter": "year(datum.date) == Year_selection"
+        },
+        {
+          "aggregate": [
+            { "op": "sum", "field": "cases_by_disease", "as": "total_cases" }
+          ]
+        },
+        { "calculate": "State_selection", "as": "selected_state" },
+        { "calculate": "Year_selection", "as": "selected_year" }
+      ],
+      "encoding": {
+        "text": {
+          "field": "total_cases",
+          "type": "quantitative",
+          "format": ","
+        },
+        "tooltip": [
+          { "field": "selected_state", "title": "State" },
+          { "field": "selected_year", "title": "Year" },
+          {
+            "field": "total_cases",
+            "type": "quantitative",
+            "title": "Total cases",
+            "format": ","
+          }
+        ]
+      }
+    }
+  ]
+}

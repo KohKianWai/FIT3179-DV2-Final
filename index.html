@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/vega@5.22.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.5.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.21.0"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css" 
+    integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" >
+    <title>FIT3179 DV2</title>
+</head>
+<body>
+    <div class="page">
+        <div id="topic">
+            <div class="pure-g">
+                <div class="pure-u-1-1">
+                    <h1 id="title">Health: Communicable Disease in Malaysia</h1>
+                    <h2 id="subtitle">Exploring the Trends, Patterns, and Insights on Malaysia's Major Infectious Diseases</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class = pure-u-1-1>
+                <div id="choropleth_map"></div>
+                <div id="map-1" class="annotations">
+                    Selangor has the highest 
+                    dengue cases in 2019
+                </div>
+                <div id="line-map-1" class="line"></div>
+                <div id="map-2" class="annotations">
+                    Terengganu has the lowest 
+                    dengue cases in 2019
+                </div>
+                <div id="line-map-2" class="line"></div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-left">
+                    <p>In 2019, <span class="dengue">dengue</span> spread more in the <span class="bold">centre areas</span> of Malaysia. 
+                        With many people living close together and more buildings 
+                        around, mosquitoes had more chances to breed in places like 
+                        <span class="bold">puddles and drains</span>. As cities grow fast, it becomes easier for 
+                        diseases like <span class="dengue">dengue</span> to <span class="bold">spread quickly</span> if we're not careful.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-right">
+                    <p>In <span class="bold">quieter parts</span> of the country, especially in the <span class="bold">north and east</span> of Malaysia, 
+                        there were <span class="bold">fewer cases</span>. These areas may have <span class="bold">fewer people</span> and 
+                        more open spaces, which help stop the spread. This shows how 
+                        important it is to improve health efforts in cities to keep 
+                        people safe from <span class="dengue">dengue</span>.
+                </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class="pure-u-1-2">
+                <div id="disease_death_rate"></div>
+                <div id="death" class="annotations">
+                    Dengue rate increase significantly from 2012 to 2014
+                </div>
+                <div id="death-line" class="line"></div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="description-right">
+                    <p>Over the years, Malaysia faced different challenges with 
+                        diseases that could <span class="bold">spread easily</span>. One of the <span class="bold">biggest scares</span>
+                        came when <span class="dengue">dengue</span> suddenly became much more deadly 
+                        in a short time, catching many by surprise. This <span class="bold">sharp rise</span>
+                        made it clear that even known diseases can turn dangerous 
+                        if not carefully managed, showing how fast a health crisis can appear.</p>
+                    <p>
+                        While some diseases brought fear, others showed hope. 
+                        <span class="malaria">Malaria</span> became <span class="bold">less of a threat</span> as time went on, 
+                        showing the power of good healthcare and prevention. 
+                        At the same time, diseases like <span class="cholera">cholera</span> and <span class="typhoid">typhoid</span> 
+                        <span class="bold">stayed under control</span>, proving that strong systems and early 
+                        action can keep communities safe from harm.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class="pure-u-1-2">
+                <div class="description-left">
+                    <p>Over the years, the number of people getting infected with certain diseases 
+                        in Malaysia kept changing. Just before the <span class="bold">COVID-19 pandemic</span>, the number 
+                        of cases <span class="bold">went up</span>, but during <span class="bold">lockdowns</span>, <span class="bold">fewer people</span> went to clinics or 
+                        got tested, so the numbers <span class="bold">dropped</span>.
+                    </p>
+                    <p>
+                        One big change was how <span class="syphilis">syphilis</span> slowly became a <span class="bold">bigger problem</span>, 
+                        growing each year and needing more attention. At the same time, 
+                        diseases like <span class="hiv">H.I.V</span> and <span class="aids">AIDS</span> <span class="bold">stayed steady</span>, showing that the 
+                        health system is doing a good job in managing them. These 
+                        trends tell us that while some battles are under control, 
+                        new ones are growing quietly in the background.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-2">
+                <div id="std"></div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class="pure-u-1-1">
+                <div id="dengue_symptoms"></div>
+                <div id="symptoms" class="annotations">
+                    Fever is the most common symptom of dengue
+                </div>
+                <div id="symptom-line" class="line"></div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-left">
+                    <p>From 2013 to 2022, many people in <span class="bold">Sarawak</span> got <span class="dengue">dengue</span> and most of them 
+                        felt very sick. The sickness often started with a <span class="bold">high fever</span>, followed 
+                        by <span class="bold">strong headaches</span> and <span class="bold">pain in the joints or muscles</span>. These symptoms 
+                        were very common because <span class="dengue">dengue</span> is a virus that attacks the whole body, 
+                        causing <span class="bold">inflammation</span> and making people feel very tired and sore.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-right">
+                    <p>Other symptoms like <span class="bold">nausea</span>, <span class="bold">eye pain</span>, or <span class="bold">rashes</span> also appeared, 
+                        but not in everyone. Some people felt like vomiting because their 
+                        stomach was upset from the infection. Others got rashes as 
+                        their body reacted to the virus. These symptoms might depend
+                        on the person's <span class="bold">age</span>, <span class="bold">health</span>, or <span class="bold">how early they got treatment</span>. 
+                        This shows that while <span class="dengue">dengue</span> affects everyone differently.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class="pure-u-1-1">
+                <div id="diseases_cases"></div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-left">
+                    <p>
+                        From 2000 to 2021, some diseases in Malaysia stayed steady, but <span class="dengue">dengue</span> kept <span class="bold">rising</span>.
+                        This is likely because <span class="bold">mosquitoes</span>, which spread <span class="dengue">dengue</span>, thrive in warm, wet places
+                        which something Malaysia has all year. As cities grew and more people lived close together, 
+                        <span class="dengue">dengue</span> spread more easily, especially during <span class="bold">rainy seasons</span> when standing water wasn't cleared.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-right">
+                    <p>
+                        There were also times when cases dropped, especially during the <span class="bold">COVID-19 lockdowns</span>
+                        as people staying indoors, wearing masks, and travelling less.
+                        But even before that, <span class="dengue">dengue</span> had already become a major problem. Unlike 
+                        other diseases like <span class="hiv">H.I.V</span>, <span class="malaria">malaria</span> and 
+                        <span class="tuberculosis">tuberculosis</span>, <span class="dengue">dengue</span> is <span class="bold">harder</span> to control because 
+                        it's closely linked to the environment and daily habits.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pure-g">
+            <div class="pure-u-1-1">
+                <h2 id="hierarchy">Hierarchy of Communicable Diseases</h2>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-left">
+                    <p>
+                        The radial tree below shows how different communicable diseases are connected in a <span class="bold">hierarchy</span>. 
+                        It starts from the <span class="bold">center</span> with Communicable Diseases as the main category and 
+                        branches outward into <span class="bold">Viral</span>, <span class="bold">Bacterial</span>, and <span class="bold">Parasitic</span> Diseases.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-2">
+                <div class="full-description-right">
+                    <p>
+                        Each branch then splits 
+                        further into how the diseases spread, such as through <span class="bold">air</span>, <span class="bold">water</span>, 
+                        <span class="bold">contact</span>, or <span class="bold">vectors</span>
+                        like mosquitoes. The outermost circles represent specific diseases such as <span class="dengue">dengue</span> 
+                        <span class="tuberculosis">tuberculosis</span>, and <span class="malaria">malaria</span>.
+                    </p>
+                </div>
+            </div>
+            <div class="pure-u-1-1">
+                <div id="disease_category"></div>
+            </div>
+        </div>
+        
+        <div id="metadata">
+            <p><span style="font-weight: bold;">Author:</span> Koh Kian Wai</p>
+            <p><span style="font-weight: bold;">Data source:</span></p>
+            <p><a href="https://data.mendeley.com/datasets/r3k8rxg2cw/1">https://data.mendeley.com/datasets/r3k8rxg2cw/1</a> (Zuliana Zulkifli)</p>
+            <p><a href="https://data.gov.my/data-catalogue/population_state">https://data.gov.my/data-catalogue/population_state</a> (DOSM)</p>
+            <p><a href="https://archive.data.gov.my/data/en_US/dataset/number-of-deaths-by-type-of-diseases-malaysia">https://archive.data.gov.my/data/en_US/dataset/number-of-deaths-by-type-of-diseases-malaysia</a> (Nazurah Syahirah Binti Nazaruddin)</p>
+            <p><a href="https://data.gov.my/data-catalogue/std_state">https://data.gov.my/data-catalogue/std_state</a> (Data.gov)</p>
+            <p><a href="https://onlinelibrary.wiley.com/doi/10.1155/2024/9422074">https://onlinelibrary.wiley.com/doi/10.1155/2024/9422074</a> (Jo Hun Teh, Johnny Pangkas, Hamidi Mohamad Sharkawi, Euphrasia Bari, Irwilla Ibrahim, Kung Yee Wong, Choo Huck Ooi)</p>
+            <p><a href="https://archive.data.gov.my/data/en_US/dataset/number-of-cases-of-communicable-diseases-by-type-of-diseases-malaysia/resource/2a49b08d-2a8b-4bdf-adf5-1888a4bd70de">https://archive.data.gov.my/data/en_US/dataset/number-of-cases-of-communicable-diseases-by-type-of-diseases-malaysia/resource/2a49b08d-2a8b-4bdf-adf5-1888a4bd70de</a> (DOSM)</p>
+            <p><a href="https://www.who.int/news-room/fact-sheets">https://www.who.int/news-room/fact-sheets</a> (WHO)</p>
+            <p><a href="https://www.cdc.gov/">https://www.cdc.gov/</a> (CDC)</p>
+            <p><span style="font-weight: bold;">Date:</span> 17 October 2025</p>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        var spec = "choropleth_map.vg.json";
+        var spec2 = "disease_death_rate.vg.json";
+        var spec3 = "std.vg.json";
+        var spec4 = "dengue_symptoms.vg.json";
+        var spec5 = "diseases_cases.vg.json";
+        var spec6 = "disease_category.vg.json";
+
+        vegaEmbed('#choropleth_map', spec, { "actions": false }).then(function(result) {
+        // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+
+        vegaEmbed('#disease_death_rate', spec2, { "actions": false }).then(function(result) {
+            // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+
+        vegaEmbed('#std', spec3, { "actions": false }).then(function(result) {
+            // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+
+        vegaEmbed('#dengue_symptoms', spec4, { "actions": false }).then(function(result) {
+            // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+
+        vegaEmbed('#diseases_cases', spec5, { "actions": false }).then(function(result) {
+            // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+
+        vegaEmbed('#disease_category', spec6, { "actions": false }).then(function(result) {
+            // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+        }).catch(console.error);
+    </script>
+</body>
+</html>

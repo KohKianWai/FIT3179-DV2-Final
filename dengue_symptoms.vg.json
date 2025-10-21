@@ -1,0 +1,153 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v6.json",
+  "description": "Packed bubble chart showing symptom cases.",
+  "width": 800,
+  "height": 450,
+  "padding": { "top": 15, "left": 20 },
+  "background": "#faf8f3",
+  "autosize": "none",
+  "signals": [
+    { "name": "cx", "update": "width / 2" },
+    { "name": "cy", "update": "height / 2" },
+    { "name": "gravityX", "value": 0.2 },
+    { "name": "gravityY", "value": 0.5 }
+  ],
+  "data": [
+    {
+      "name": "symptoms",
+      "values": [
+        { "Symptom": "Fever", "Cases": 9372, "Percentage": 99.9 },
+        { "Symptom": "Headache", "Cases": 8493, "Percentage": 90.5 },
+        {
+          "Symptom": "Body ache/joint pains",
+          "Cases": 7423,
+          "Percentage": 79.1
+        },
+        { "Symptom": "Nausea", "Cases": 4186, "Percentage": 44.6 },
+        { "Symptom": "Rash", "Cases": 1051, "Percentage": 11.2 },
+        { "Symptom": "Retro-orbital pain", "Cases": 908, "Percentage": 9.7 },
+        { "Symptom": "Abdominal pain", "Cases": 375, "Percentage": 4.0 },
+        { "Symptom": "Haemorrhage", "Cases": 89, "Percentage": 0.9 },
+        { "Symptom": "Diarrhoea", "Cases": 171, "Percentage": 1.8 }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "size",
+      "type": "sqrt",
+      "domain": { "data": "symptoms", "field": "Cases" },
+      "range": [1800, 35000]
+    },
+    {
+      "name": "color",
+      "type": "ordinal",
+      "domain": [
+        "Fever",
+        "Headache",
+        "Body ache/joint pains",
+        "Nausea",
+        "Rash",
+        "Retro-orbital pain",
+        "Abdominal pain",
+        "Haemorrhage",
+        "Diarrhoea"
+      ],
+      "range": [
+        "#9ed1f7",
+        "#f7a399",
+        "#c9a0dc",
+        "#f6d55c",
+        "#e8a87c",
+        "#f7b6d2",
+        "#d7b89c",
+        "#c6ecea",
+        "#b0b0b0"
+      ]
+    }
+  ],
+  "marks": [
+    {
+      "name": "nodes",
+      "type": "symbol",
+      "from": { "data": "symptoms" },
+      "encode": {
+        "enter": {
+          "fill": { "scale": "color", "field": "Symptom" },
+          "xfocus": { "signal": "cx" },
+          "yfocus": { "signal": "cy" },
+          "tooltip": {
+            "signal": "{'Symptom': datum.Symptom, 'Cases': format(datum.Cases, ','), 'Percentage': datum.Percentage + '%'}"
+          }
+        },
+        "update": {
+          "size": { "scale": "size", "field": "Cases" },
+          "stroke": { "value": "white" },
+          "strokeWidth": { "value": 1 }
+        }
+      },
+      "transform": [
+        {
+          "type": "force",
+          "iterations": 100,
+          "static": true,
+          "forces": [
+            {
+              "force": "collide",
+              "iterations": 2,
+              "radius": { "expr": "sqrt(datum.size)/2" }
+            },
+            {
+              "force": "center",
+              "x": { "signal": "cx" },
+              "y": { "signal": "cy" }
+            },
+            {
+              "force": "x",
+              "x": "xfocus",
+              "strength": { "signal": "gravityX" }
+            },
+            {
+              "force": "y",
+              "y": "yfocus",
+              "strength": { "signal": "gravityY" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "encode": {
+        "enter": {
+          "x": { "signal": "width / 2 + 30" },
+          "y": { "value": 0 },
+          "text": {
+            "value": "Distribution of Dengue Symptoms Among 9,384 Cases in Sarawak (2013-2022)"
+          },
+          "align": { "value": "center" },
+          "baseline": { "value": "top" },
+          "fontSize": { "value": 18 },
+          "font": { "value": "PT Serif" },
+          "fontWeight": { "value": "bold" },
+          "fill": { "value": "black" }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "from": { "data": "nodes" },
+      "encode": {
+        "enter": {
+          "align": { "value": "center" },
+          "baseline": { "value": "middle" },
+          "fontSize": { "value": 13 },
+          "fontWeight": { "value": "500" },
+          "fill": { "value": "black" },
+          "text": { "field": "datum.Symptom" }
+        },
+        "update": { "x": { "field": "x" }, "y": { "field": "y" } }
+      }
+    }
+  ]
+}

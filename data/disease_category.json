@@ -1,0 +1,45 @@
+[
+  { "id": "root", "name": "Communicable Diseases", "parent": null },
+
+  { "id": "viral", "name": "Viral Diseases", "parent": "root" },
+  { "id": "viral_vector", "name": "Vector-borne", "parent": "viral" },
+  { "id": "viral_air", "name": "Airborne", "parent": "viral" },
+  { "id": "viral_blood", "name": "Blood-borne", "parent": "viral" },
+  { "id": "viral_food", "name": "Food/Water-borne", "parent": "viral" },
+  { "id": "viral_contact", "name": "Contact", "parent": "viral" },
+  { "id": "dengue", "name": "Dengue", "parent": "viral_vector" },
+  { "id": "zika", "name": "Zika", "parent": "viral_vector" },
+  { "id": "chikungunya", "name": "Chikungunya", "parent": "viral_vector" },
+  { "id": "measles", "name": "Measles", "parent": "viral_air" },
+  { "id": "influenza", "name": "Influenza", "parent": "viral_air" },
+  { "id": "covid", "name": "COVID-19", "parent": "viral_air" },
+  { "id": "hiv", "name": "H.I.V", "parent": "viral_blood" },
+  { "id": "aids", "name": "AIDS", "parent": "viral_blood" },
+  { "id": "hepa", "name": "Hepatitis A", "parent": "viral_food" },
+  { "id": "rota", "name": "Rotavirus", "parent": "viral_food" },
+  { "id": "hfmd", "name": "HFMD", "parent": "viral_contact" },
+
+  { "id": "bacterial", "name": "Bacterial Diseases", "parent": "root" },
+  { "id": "bacterial_water", "name": "Water-borne", "parent": "bacterial" },
+  { "id": "bacterial_air", "name": "Airborne", "parent": "bacterial" },
+  {
+    "id": "bacterial_sex",
+    "name": "Sexual transmission",
+    "parent": "bacterial"
+  },
+  { "id": "bacterial_contact", "name": "Contact", "parent": "bacterial" },
+  { "id": "cholera", "name": "Cholera", "parent": "bacterial_water" },
+  { "id": "typhoid", "name": "Typhoid", "parent": "bacterial_water" },
+  { "id": "tb", "name": "Tuberculosis", "parent": "bacterial_air" },
+  { "id": "syphilis", "name": "Syphilis", "parent": "bacterial_sex" },
+  { "id": "gonorrhea", "name": "Gonorrhea", "parent": "bacterial_sex" },
+  { "id": "leprosy", "name": "Leprosy", "parent": "bacterial_contact" },
+
+  { "id": "parasitic", "name": "Parasitic Diseases", "parent": "root" },
+  { "id": "parasite_vector", "name": "Vector-borne", "parent": "parasitic" },
+  { "id": "parasite_food", "name": "Food/Water-borne", "parent": "parasitic" },
+  { "id": "malaria", "name": "Malaria", "parent": "parasite_vector" },
+  { "id": "trypano", "name": "Trypanosomiasis", "parent": "parasite_vector" },
+  { "id": "amoeba", "name": "Amoebiasis", "parent": "parasite_food" },
+  { "id": "giardia", "name": "Giardiasis", "parent": "parasite_food" }
+]

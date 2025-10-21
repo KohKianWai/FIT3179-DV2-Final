@@ -1,0 +1,481 @@
+"date","state","disease","cases","incidence"
+"2017-01-01","Malaysia","AIDS",1289,3.98
+"2018-01-01","Malaysia","AIDS",919,2.8
+"2019-01-01","Malaysia","AIDS",1122,3.44
+"2020-01-01","Malaysia","AIDS",1038,3.19
+"2021-01-01","Malaysia","AIDS",878,2.69
+"2022-01-01","Malaysia","AIDS",1211,3.71
+"2017-01-01","Malaysia","Chancroid",3,0.01
+"2018-01-01","Malaysia","Chancroid",4,0.01
+"2019-01-01","Malaysia","Chancroid",2,0.01
+"2020-01-01","Malaysia","Chancroid",3,0.01
+"2021-01-01","Malaysia","Chancroid",1,0
+"2022-01-01","Malaysia","Chancroid",0,0
+"2017-01-01","Malaysia","Gonorrhea",3364,10.39
+"2018-01-01","Malaysia","Gonorrhea",3130,9.52
+"2019-01-01","Malaysia","Gonorrhea",3013,9.25
+"2020-01-01","Malaysia","Gonorrhea",2339,7.18
+"2021-01-01","Malaysia","Gonorrhea",1461,4.47
+"2022-01-01","Malaysia","Gonorrhea",1819,5.57
+"2017-01-01","Malaysia","H.I.V",3347,10.33
+"2018-01-01","Malaysia","H.I.V",3293,10.02
+"2019-01-01","Malaysia","H.I.V",3564,10.94
+"2020-01-01","Malaysia","H.I.V",3146,9.66
+"2021-01-01","Malaysia","H.I.V",2760,8.45
+"2022-01-01","Malaysia","H.I.V",3177,9.73
+"2017-01-01","Malaysia","Syphillis",2591,8
+"2018-01-01","Malaysia","Syphillis",3077,9.36
+"2019-01-01","Malaysia","Syphillis",3504,10.75
+"2020-01-01","Malaysia","Syphillis",3462,10.63
+"2021-01-01","Malaysia","Syphillis",3461,10.6
+"2022-01-01","Malaysia","Syphillis",4669,14.3
+"2017-01-01","Johor","AIDS",178,4.72
+"2018-01-01","Johor","AIDS",114,2.98
+"2019-01-01","Johor","AIDS",111,2.95
+"2020-01-01","Johor","AIDS",210,5.58
+"2021-01-01","Johor","AIDS",190,5.01
+"2022-01-01","Johor","AIDS",271,6.74
+"2017-01-01","Johor","Chancroid",1,0.03
+"2018-01-01","Johor","Chancroid",0,0
+"2019-01-01","Johor","Chancroid",0,0
+"2020-01-01","Johor","Chancroid",0,0
+"2021-01-01","Johor","Chancroid",0,0
+"2022-01-01","Johor","Chancroid",0,0
+"2017-01-01","Johor","Gonorrhea",404,10.72
+"2018-01-01","Johor","Gonorrhea",339,8.87
+"2019-01-01","Johor","Gonorrhea",311,8.26
+"2020-01-01","Johor","Gonorrhea",296,7.86
+"2021-01-01","Johor","Gonorrhea",268,7.06
+"2022-01-01","Johor","Gonorrhea",149,3.7
+"2017-01-01","Johor","H.I.V",347,9.2
+"2018-01-01","Johor","H.I.V",310,8.11
+"2019-01-01","Johor","H.I.V",338,8.98
+"2020-01-01","Johor","H.I.V",223,5.92
+"2021-01-01","Johor","H.I.V",165,4.35
+"2022-01-01","Johor","H.I.V",219,5.44
+"2017-01-01","Johor","Syphillis",295,7.82
+"2018-01-01","Johor","Syphillis",311,8.14
+"2019-01-01","Johor","Syphillis",345,9.17
+"2020-01-01","Johor","Syphillis",345,9.17
+"2021-01-01","Johor","Syphillis",392,10.33
+"2022-01-01","Johor","Syphillis",484,12.03
+"2017-01-01","Kedah","AIDS",40,1.84
+"2018-01-01","Kedah","AIDS",43,1.95
+"2019-01-01","Kedah","AIDS",54,2.48
+"2020-01-01","Kedah","AIDS",48,2.2
+"2021-01-01","Kedah","AIDS",35,1.6
+"2022-01-01","Kedah","AIDS",58,2.67
+"2017-01-01","Kedah","Chancroid",0,0
+"2018-01-01","Kedah","Chancroid",0,0
+"2019-01-01","Kedah","Chancroid",0,0
+"2020-01-01","Kedah","Chancroid",0,0
+"2021-01-01","Kedah","Chancroid",0,0
+"2022-01-01","Kedah","Chancroid",0,0
+"2017-01-01","Kedah","Gonorrhea",118,5.42
+"2018-01-01","Kedah","Gonorrhea",134,6.07
+"2019-01-01","Kedah","Gonorrhea",129,5.92
+"2020-01-01","Kedah","Gonorrhea",101,4.63
+"2021-01-01","Kedah","Gonorrhea",36,1.64
+"2022-01-01","Kedah","Gonorrhea",77,3.55
+"2017-01-01","Kedah","H.I.V",187,8.6
+"2018-01-01","Kedah","H.I.V",186,8.43
+"2019-01-01","Kedah","H.I.V",177,8.12
+"2020-01-01","Kedah","H.I.V",146,6.7
+"2021-01-01","Kedah","H.I.V",118,5.38
+"2022-01-01","Kedah","H.I.V",110,5.07
+"2017-01-01","Kedah","Syphillis",83,3.82
+"2018-01-01","Kedah","Syphillis",109,4.94
+"2019-01-01","Kedah","Syphillis",114,5.23
+"2020-01-01","Kedah","Syphillis",153,7.02
+"2021-01-01","Kedah","Syphillis",80,3.65
+"2022-01-01","Kedah","Syphillis",185,8.52
+"2017-01-01","Kelantan","AIDS",144,7.8
+"2018-01-01","Kelantan","AIDS",49,2.6
+"2019-01-01","Kelantan","AIDS",80,4.24
+"2020-01-01","Kelantan","AIDS",48,2.55
+"2021-01-01","Kelantan","AIDS",27,1.4
+"2022-01-01","Kelantan","AIDS",47,2.57
+"2017-01-01","Kelantan","Chancroid",0,0
+"2018-01-01","Kelantan","Chancroid",0,0
+"2019-01-01","Kelantan","Chancroid",0,0
+"2020-01-01","Kelantan","Chancroid",0,0
+"2021-01-01","Kelantan","Chancroid",0,0
+"2022-01-01","Kelantan","Chancroid",0,0
+"2017-01-01","Kelantan","Gonorrhea",69,3.74
+"2018-01-01","Kelantan","Gonorrhea",89,4.72
+"2019-01-01","Kelantan","Gonorrhea",74,3.92
+"2020-01-01","Kelantan","Gonorrhea",49,2.6
+"2021-01-01","Kelantan","Gonorrhea",28,1.45
+"2022-01-01","Kelantan","Gonorrhea",47,2.57
+"2017-01-01","Kelantan","H.I.V",136,7.36
+"2018-01-01","Kelantan","H.I.V",99,5.25
+"2019-01-01","Kelantan","H.I.V",107,5.67
+"2020-01-01","Kelantan","H.I.V",90,4.77
+"2021-01-01","Kelantan","H.I.V",82,4.25
+"2022-01-01","Kelantan","H.I.V",118,6.45
+"2017-01-01","Kelantan","Syphillis",113,6.12
+"2018-01-01","Kelantan","Syphillis",126,6.69
+"2019-01-01","Kelantan","Syphillis",132,7
+"2020-01-01","Kelantan","Syphillis",74,3.92
+"2021-01-01","Kelantan","Syphillis",70,3.63
+"2022-01-01","Kelantan","Syphillis",95,5.19
+"2017-01-01","Melaka","AIDS",112,12.15
+"2018-01-01","Melaka","AIDS",100,10.7
+"2019-01-01","Melaka","AIDS",71,7.63
+"2020-01-01","Melaka","AIDS",66,7.09
+"2021-01-01","Melaka","AIDS",59,6.29
+"2022-01-01","Melaka","AIDS",73,7.24
+"2017-01-01","Melaka","Chancroid",0,0
+"2018-01-01","Melaka","Chancroid",0,0
+"2019-01-01","Melaka","Chancroid",0,0
+"2020-01-01","Melaka","Chancroid",1,0.11
+"2021-01-01","Melaka","Chancroid",0,0
+"2022-01-01","Melaka","Chancroid",0,0
+"2017-01-01","Melaka","Gonorrhea",107,11.61
+"2018-01-01","Melaka","Gonorrhea",101,10.81
+"2019-01-01","Melaka","Gonorrhea",115,12.36
+"2020-01-01","Melaka","Gonorrhea",105,11.28
+"2021-01-01","Melaka","Gonorrhea",47,5.01
+"2022-01-01","Melaka","Gonorrhea",72,7.14
+"2017-01-01","Melaka","H.I.V",113,12.26
+"2018-01-01","Melaka","H.I.V",78,8.35
+"2019-01-01","Melaka","H.I.V",114,12.25
+"2020-01-01","Melaka","H.I.V",70,7.52
+"2021-01-01","Melaka","H.I.V",87,9.28
+"2022-01-01","Melaka","H.I.V",74,7.34
+"2017-01-01","Melaka","Syphillis",73,7.92
+"2018-01-01","Melaka","Syphillis",103,11.02
+"2019-01-01","Melaka","Syphillis",152,16.33
+"2020-01-01","Melaka","Syphillis",136,14.61
+"2021-01-01","Melaka","Syphillis",168,17.92
+"2022-01-01","Melaka","Syphillis",216,21.43
+"2017-01-01","Negeri Sembilan","AIDS",29,2.57
+"2018-01-01","Negeri Sembilan","AIDS",23,2.02
+"2019-01-01","Negeri Sembilan","AIDS",31,2.74
+"2020-01-01","Negeri Sembilan","AIDS",21,1.86
+"2021-01-01","Negeri Sembilan","AIDS",22,1.95
+"2022-01-01","Negeri Sembilan","AIDS",23,1.9
+"2017-01-01","Negeri Sembilan","Chancroid",0,0
+"2018-01-01","Negeri Sembilan","Chancroid",0,0
+"2019-01-01","Negeri Sembilan","Chancroid",0,0
+"2020-01-01","Negeri Sembilan","Chancroid",0,0
+"2021-01-01","Negeri Sembilan","Chancroid",0,0
+"2022-01-01","Negeri Sembilan","Chancroid",0,0
+"2017-01-01","Negeri Sembilan","Gonorrhea",118,10.45
+"2018-01-01","Negeri Sembilan","Gonorrhea",89,7.8
+"2019-01-01","Negeri Sembilan","Gonorrhea",74,6.55
+"2020-01-01","Negeri Sembilan","Gonorrhea",48,4.25
+"2021-01-01","Negeri Sembilan","Gonorrhea",33,2.92
+"2022-01-01","Negeri Sembilan","Gonorrhea",40,3.31
+"2017-01-01","Negeri Sembilan","H.I.V",112,9.92
+"2018-01-01","Negeri Sembilan","H.I.V",133,11.66
+"2019-01-01","Negeri Sembilan","H.I.V",126,11.15
+"2020-01-01","Negeri Sembilan","H.I.V",113,10
+"2021-01-01","Negeri Sembilan","H.I.V",94,8.33
+"2022-01-01","Negeri Sembilan","H.I.V",95,7.86
+"2017-01-01","Negeri Sembilan","Syphillis",62,5.49
+"2018-01-01","Negeri Sembilan","Syphillis",83,7.27
+"2019-01-01","Negeri Sembilan","Syphillis",98,8.67
+"2020-01-01","Negeri Sembilan","Syphillis",85,7.52
+"2021-01-01","Negeri Sembilan","Syphillis",115,10.19
+"2022-01-01","Negeri Sembilan","Syphillis",113,9.35
+"2017-01-01","Pahang","AIDS",104,6.19
+"2018-01-01","Pahang","AIDS",37,2.17
+"2019-01-01","Pahang","AIDS",64,3.82
+"2020-01-01","Pahang","AIDS",42,2.51
+"2021-01-01","Pahang","AIDS",46,2.73
+"2022-01-01","Pahang","AIDS",27,1.67
+"2017-01-01","Pahang","Chancroid",0,0
+"2018-01-01","Pahang","Chancroid",0,0
+"2019-01-01","Pahang","Chancroid",0,0
+"2020-01-01","Pahang","Chancroid",1,0.06
+"2021-01-01","Pahang","Chancroid",0,0
+"2022-01-01","Pahang","Chancroid",0,0
+"2017-01-01","Pahang","Gonorrhea",141,8.4
+"2018-01-01","Pahang","Gonorrhea",135,7.93
+"2019-01-01","Pahang","Gonorrhea",135,8.06
+"2020-01-01","Pahang","Gonorrhea",133,7.94
+"2021-01-01","Pahang","Gonorrhea",89,5.28
+"2022-01-01","Pahang","Gonorrhea",81,5.02
+"2017-01-01","Pahang","H.I.V",127,7.56
+"2018-01-01","Pahang","H.I.V",140,8.22
+"2019-01-01","Pahang","H.I.V",109,6.51
+"2020-01-01","Pahang","H.I.V",137,8.18
+"2021-01-01","Pahang","H.I.V",145,8.61
+"2022-01-01","Pahang","H.I.V",128,7.94
+"2017-01-01","Pahang","Syphillis",55,3.28
+"2018-01-01","Pahang","Syphillis",109,6.4
+"2019-01-01","Pahang","Syphillis",121,7.23
+"2020-01-01","Pahang","Syphillis",119,7.11
+"2021-01-01","Pahang","Syphillis",75,4.45
+"2022-01-01","Pahang","Syphillis",79,4.9
+"2017-01-01","Perak","AIDS",50,1.96
+"2018-01-01","Perak","AIDS",42,1.63
+"2019-01-01","Perak","AIDS",66,2.63
+"2020-01-01","Perak","AIDS",91,3.62
+"2021-01-01","Perak","AIDS",96,3.83
+"2022-01-01","Perak","AIDS",75,2.97
+"2017-01-01","Perak","Chancroid",0,0
+"2018-01-01","Perak","Chancroid",0,0
+"2019-01-01","Perak","Chancroid",0,0
+"2020-01-01","Perak","Chancroid",0,0
+"2021-01-01","Perak","Chancroid",0,0
+"2022-01-01","Perak","Chancroid",0,0
+"2017-01-01","Perak","Gonorrhea",49,1.92
+"2018-01-01","Perak","Gonorrhea",52,2.02
+"2019-01-01","Perak","Gonorrhea",65,2.59
+"2020-01-01","Perak","Gonorrhea",78,3.1
+"2021-01-01","Perak","Gonorrhea",36,1.44
+"2022-01-01","Perak","Gonorrhea",50,1.98
+"2017-01-01","Perak","H.I.V",154,6.04
+"2018-01-01","Perak","H.I.V",167,6.5
+"2019-01-01","Perak","H.I.V",163,6.49
+"2020-01-01","Perak","H.I.V",158,6.29
+"2021-01-01","Perak","H.I.V",116,4.62
+"2022-01-01","Perak","H.I.V",148,5.87
+"2017-01-01","Perak","Syphillis",119,4.67
+"2018-01-01","Perak","Syphillis",140,5.45
+"2019-01-01","Perak","Syphillis",194,7.72
+"2020-01-01","Perak","Syphillis",257,10.23
+"2021-01-01","Perak","Syphillis",279,11.12
+"2022-01-01","Perak","Syphillis",285,11.3
+"2017-01-01","Perlis","AIDS",6,2.34
+"2018-01-01","Perlis","AIDS",5,1.93
+"2019-01-01","Perlis","AIDS",15,5.9
+"2020-01-01","Perlis","AIDS",9,3.54
+"2021-01-01","Perlis","AIDS",9,3.52
+"2022-01-01","Perlis","AIDS",12,4.14
+"2017-01-01","Perlis","Chancroid",0,0
+"2018-01-01","Perlis","Chancroid",0,0
+"2019-01-01","Perlis","Chancroid",0,0
+"2020-01-01","Perlis","Chancroid",0,0
+"2021-01-01","Perlis","Chancroid",0,0
+"2022-01-01","Perlis","Chancroid",0,0
+"2017-01-01","Perlis","Gonorrhea",20,7.8
+"2018-01-01","Perlis","Gonorrhea",20,7.72
+"2019-01-01","Perlis","Gonorrhea",20,7.86
+"2020-01-01","Perlis","Gonorrhea",7,2.75
+"2021-01-01","Perlis","Gonorrhea",9,3.52
+"2022-01-01","Perlis","Gonorrhea",5,1.73
+"2017-01-01","Perlis","H.I.V",19,7.41
+"2018-01-01","Perlis","H.I.V",14,5.4
+"2019-01-01","Perlis","H.I.V",17,6.68
+"2020-01-01","Perlis","H.I.V",12,4.72
+"2021-01-01","Perlis","H.I.V",15,5.87
+"2022-01-01","Perlis","H.I.V",18,6.21
+"2017-01-01","Perlis","Syphillis",13,5.07
+"2018-01-01","Perlis","Syphillis",16,6.17
+"2019-01-01","Perlis","Syphillis",12,4.72
+"2020-01-01","Perlis","Syphillis",6,2.36
+"2021-01-01","Perlis","Syphillis",12,4.7
+"2022-01-01","Perlis","Syphillis",9,3.11
+"2017-01-01","Pulau Pinang","AIDS",17,0.97
+"2018-01-01","Pulau Pinang","AIDS",12,0.68
+"2019-01-01","Pulau Pinang","AIDS",40,2.25
+"2020-01-01","Pulau Pinang","AIDS",15,0.85
+"2021-01-01","Pulau Pinang","AIDS",14,0.79
+"2022-01-01","Pulau Pinang","AIDS",34,1.96
+"2017-01-01","Pulau Pinang","Chancroid",0,0
+"2018-01-01","Pulau Pinang","Chancroid",0,0
+"2019-01-01","Pulau Pinang","Chancroid",0,0
+"2020-01-01","Pulau Pinang","Chancroid",1,0.06
+"2021-01-01","Pulau Pinang","Chancroid",0,0
+"2022-01-01","Pulau Pinang","Chancroid",0,0
+"2017-01-01","Pulau Pinang","Gonorrhea",38,2.18
+"2018-01-01","Pulau Pinang","Gonorrhea",33,1.87
+"2019-01-01","Pulau Pinang","Gonorrhea",44,2.48
+"2020-01-01","Pulau Pinang","Gonorrhea",68,3.83
+"2021-01-01","Pulau Pinang","Gonorrhea",41,2.31
+"2022-01-01","Pulau Pinang","Gonorrhea",74,4.26
+"2017-01-01","Pulau Pinang","H.I.V",193,11.05
+"2018-01-01","Pulau Pinang","H.I.V",233,13.18
+"2019-01-01","Pulau Pinang","H.I.V",290,16.34
+"2020-01-01","Pulau Pinang","H.I.V",303,17.07
+"2021-01-01","Pulau Pinang","H.I.V",237,13.36
+"2022-01-01","Pulau Pinang","H.I.V",246,14.15
+"2017-01-01","Pulau Pinang","Syphillis",85,4.87
+"2018-01-01","Pulau Pinang","Syphillis",175,9.9
+"2019-01-01","Pulau Pinang","Syphillis",286,16.12
+"2020-01-01","Pulau Pinang","Syphillis",332,18.71
+"2021-01-01","Pulau Pinang","Syphillis",327,18.43
+"2022-01-01","Pulau Pinang","Syphillis",455,26.17
+"2017-01-01","Sabah","AIDS",116,3.01
+"2018-01-01","Sabah","AIDS",65,1.66
+"2019-01-01","Sabah","AIDS",92,2.36
+"2020-01-01","Sabah","AIDS",87,2.23
+"2021-01-01","Sabah","AIDS",55,1.43
+"2022-01-01","Sabah","AIDS",70,2.06
+"2017-01-01","Sabah","Chancroid",0,0
+"2018-01-01","Sabah","Chancroid",0,0
+"2019-01-01","Sabah","Chancroid",0,0
+"2020-01-01","Sabah","Chancroid",0,0
+"2021-01-01","Sabah","Chancroid",0,0
+"2022-01-01","Sabah","Chancroid",0,0
+"2017-01-01","Sabah","Gonorrhea",355,9.21
+"2018-01-01","Sabah","Gonorrhea",350,8.93
+"2019-01-01","Sabah","Gonorrhea",392,10.04
+"2020-01-01","Sabah","Gonorrhea",251,6.43
+"2021-01-01","Sabah","Gonorrhea",185,4.83
+"2022-01-01","Sabah","Gonorrhea",277,8.17
+"2017-01-01","Sabah","H.I.V",211,5.48
+"2018-01-01","Sabah","H.I.V",211,5.38
+"2019-01-01","Sabah","H.I.V",223,5.71
+"2020-01-01","Sabah","H.I.V",187,4.79
+"2021-01-01","Sabah","H.I.V",200,5.22
+"2022-01-01","Sabah","H.I.V",314,9.26
+"2017-01-01","Sabah","Syphillis",230,5.97
+"2018-01-01","Sabah","Syphillis",272,6.94
+"2019-01-01","Sabah","Syphillis",315,8.07
+"2020-01-01","Sabah","Syphillis",279,7.15
+"2021-01-01","Sabah","Syphillis",254,6.63
+"2022-01-01","Sabah","Syphillis",304,8.97
+"2017-01-01","Sarawak","AIDS",167,5.99
+"2018-01-01","Sarawak","AIDS",147,5.2
+"2019-01-01","Sarawak","AIDS",125,4.44
+"2020-01-01","Sarawak","AIDS",125,4.44
+"2021-01-01","Sarawak","AIDS",96,3.4
+"2022-01-01","Sarawak","AIDS",235,9.51
+"2017-01-01","Sarawak","Chancroid",0,0
+"2018-01-01","Sarawak","Chancroid",0,0
+"2019-01-01","Sarawak","Chancroid",2,0.07
+"2020-01-01","Sarawak","Chancroid",0,0
+"2021-01-01","Sarawak","Chancroid",0,0
+"2022-01-01","Sarawak","Chancroid",0,0
+"2017-01-01","Sarawak","Gonorrhea",980,35.13
+"2018-01-01","Sarawak","Gonorrhea",818,28.91
+"2019-01-01","Sarawak","Gonorrhea",807,28.69
+"2020-01-01","Sarawak","Gonorrhea",485,17.24
+"2021-01-01","Sarawak","Gonorrhea",240,8.5
+"2022-01-01","Sarawak","Gonorrhea",456,18.45
+"2017-01-01","Sarawak","H.I.V",226,8.1
+"2018-01-01","Sarawak","H.I.V",274,9.68
+"2019-01-01","Sarawak","H.I.V",290,10.31
+"2020-01-01","Sarawak","H.I.V",244,8.67
+"2021-01-01","Sarawak","H.I.V",236,8.36
+"2022-01-01","Sarawak","H.I.V",226,9.15
+"2017-01-01","Sarawak","Syphillis",426,15.27
+"2018-01-01","Sarawak","Syphillis",538,19.02
+"2019-01-01","Sarawak","Syphillis",549,19.52
+"2020-01-01","Sarawak","Syphillis",483,17.17
+"2021-01-01","Sarawak","Syphillis",444,15.73
+"2022-01-01","Sarawak","Syphillis",673,27.24
+"2017-01-01","Selangor","AIDS",112,1.75
+"2018-01-01","Selangor","AIDS",123,1.89
+"2019-01-01","Selangor","AIDS",141,2.16
+"2020-01-01","Selangor","AIDS",120,1.84
+"2021-01-01","Selangor","AIDS",115,1.75
+"2022-01-01","Selangor","AIDS",137,1.95
+"2017-01-01","Selangor","Chancroid",2,0.03
+"2018-01-01","Selangor","Chancroid",4,0.06
+"2019-01-01","Selangor","Chancroid",0,0
+"2020-01-01","Selangor","Chancroid",0,0
+"2021-01-01","Selangor","Chancroid",1,0.02
+"2022-01-01","Selangor","Chancroid",0,0
+"2017-01-01","Selangor","Gonorrhea",585,9.14
+"2018-01-01","Selangor","Gonorrhea",534,8.2
+"2019-01-01","Selangor","Gonorrhea",513,7.86
+"2020-01-01","Selangor","Gonorrhea",493,7.55
+"2021-01-01","Selangor","Gonorrhea",292,4.45
+"2022-01-01","Selangor","Gonorrhea",300,4.26
+"2017-01-01","Selangor","H.I.V",968,15.12
+"2018-01-01","Selangor","H.I.V",923,14.18
+"2019-01-01","Selangor","H.I.V",1082,16.57
+"2020-01-01","Selangor","H.I.V",966,14.8
+"2021-01-01","Selangor","H.I.V",842,12.84
+"2022-01-01","Selangor","H.I.V",996,14.15
+"2017-01-01","Selangor","Syphillis",664,10.37
+"2018-01-01","Selangor","Syphillis",662,10.17
+"2019-01-01","Selangor","Syphillis",742,11.37
+"2020-01-01","Selangor","Syphillis",726,11.12
+"2021-01-01","Selangor","Syphillis",783,11.94
+"2022-01-01","Selangor","Syphillis",1161,16.5
+"2017-01-01","Terengganu","AIDS",57,4.67
+"2018-01-01","Terengganu","AIDS",49,3.93
+"2019-01-01","Terengganu","AIDS",30,2.41
+"2020-01-01","Terengganu","AIDS",34,2.73
+"2021-01-01","Terengganu","AIDS",21,1.65
+"2022-01-01","Terengganu","AIDS",23,1.94
+"2017-01-01","Terengganu","Chancroid",0,0
+"2018-01-01","Terengganu","Chancroid",0,0
+"2019-01-01","Terengganu","Chancroid",0,0
+"2020-01-01","Terengganu","Chancroid",0,0
+"2021-01-01","Terengganu","Chancroid",0,0
+"2022-01-01","Terengganu","Chancroid",0,0
+"2017-01-01","Terengganu","Gonorrhea",32,2.62
+"2018-01-01","Terengganu","Gonorrhea",69,5.54
+"2019-01-01","Terengganu","Gonorrhea",39,3.13
+"2020-01-01","Terengganu","Gonorrhea",45,3.61
+"2021-01-01","Terengganu","Gonorrhea",19,1.49
+"2022-01-01","Terengganu","Gonorrhea",24,2.02
+"2017-01-01","Terengganu","H.I.V",74,6.06
+"2018-01-01","Terengganu","H.I.V",82,6.58
+"2019-01-01","Terengganu","H.I.V",65,5.22
+"2020-01-01","Terengganu","H.I.V",70,5.62
+"2021-01-01","Terengganu","H.I.V",84,6.59
+"2022-01-01","Terengganu","H.I.V",92,7.75
+"2017-01-01","Terengganu","Syphillis",41,3.36
+"2018-01-01","Terengganu","Syphillis",38,3.05
+"2019-01-01","Terengganu","Syphillis",31,2.49
+"2020-01-01","Terengganu","Syphillis",53,4.25
+"2021-01-01","Terengganu","Syphillis",30,2.35
+"2022-01-01","Terengganu","Syphillis",73,6.15
+"2017-01-01","W.P. Kuala Lumpur","AIDS",154,7.88
+"2018-01-01","W.P. Kuala Lumpur","AIDS",110,5.58
+"2019-01-01","W.P. Kuala Lumpur","AIDS",198,11.12
+"2020-01-01","W.P. Kuala Lumpur","AIDS",121,6.8
+"2021-01-01","W.P. Kuala Lumpur","AIDS",93,5.32
+"2022-01-01","W.P. Kuala Lumpur","AIDS",126,6.1
+"2017-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2018-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2019-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2020-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2021-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2022-01-01","W.P. Kuala Lumpur","Chancroid",0,0
+"2017-01-01","W.P. Kuala Lumpur","Gonorrhea",294,15.05
+"2018-01-01","W.P. Kuala Lumpur","Gonorrhea",327,16.58
+"2019-01-01","W.P. Kuala Lumpur","Gonorrhea",271,15.22
+"2020-01-01","W.P. Kuala Lumpur","Gonorrhea",173,9.72
+"2021-01-01","W.P. Kuala Lumpur","Gonorrhea",138,7.9
+"2022-01-01","W.P. Kuala Lumpur","Gonorrhea",159,7.7
+"2017-01-01","W.P. Kuala Lumpur","H.I.V",464,23.75
+"2018-01-01","W.P. Kuala Lumpur","H.I.V",428,21.71
+"2019-01-01","W.P. Kuala Lumpur","H.I.V",448,25.16
+"2020-01-01","W.P. Kuala Lumpur","H.I.V",419,23.53
+"2021-01-01","W.P. Kuala Lumpur","H.I.V",324,18.55
+"2022-01-01","W.P. Kuala Lumpur","H.I.V",380,18.4
+"2017-01-01","W.P. Kuala Lumpur","Syphillis",320,16.38
+"2018-01-01","W.P. Kuala Lumpur","Syphillis",367,18.61
+"2019-01-01","W.P. Kuala Lumpur","Syphillis",404,22.69
+"2020-01-01","W.P. Kuala Lumpur","Syphillis",410,23.02
+"2021-01-01","W.P. Kuala Lumpur","Syphillis",430,24.62
+"2022-01-01","W.P. Kuala Lumpur","Syphillis",523,25.32
+"2017-01-01","W.P. Labuan","AIDS",3,3.03
+"2018-01-01","W.P. Labuan","AIDS",0,0
+"2019-01-01","W.P. Labuan","AIDS",4,4.03
+"2020-01-01","W.P. Labuan","AIDS",1,1.01
+"2021-01-01","W.P. Labuan","AIDS",0,0
+"2022-01-01","W.P. Labuan","AIDS",0,0
+"2017-01-01","W.P. Labuan","Chancroid",0,0
+"2018-01-01","W.P. Labuan","Chancroid",0,0
+"2019-01-01","W.P. Labuan","Chancroid",0,0
+"2020-01-01","W.P. Labuan","Chancroid",0,0
+"2021-01-01","W.P. Labuan","Chancroid",0,0
+"2022-01-01","W.P. Labuan","Chancroid",0,0
+"2017-01-01","W.P. Labuan","Gonorrhea",54,54.55
+"2018-01-01","W.P. Labuan","Gonorrhea",40,39.84
+"2019-01-01","W.P. Labuan","Gonorrhea",24,24.17
+"2020-01-01","W.P. Labuan","Gonorrhea",7,7.05
+"2021-01-01","W.P. Labuan","Gonorrhea",0,0
+"2022-01-01","W.P. Labuan","Gonorrhea",8,8.26
+"2017-01-01","W.P. Labuan","H.I.V",16,16.16
+"2018-01-01","W.P. Labuan","H.I.V",15,14.94
+"2019-01-01","W.P. Labuan","H.I.V",15,15.11
+"2020-01-01","W.P. Labuan","H.I.V",8,8.06
+"2021-01-01","W.P. Labuan","H.I.V",15,14.99
+"2022-01-01","W.P. Labuan","H.I.V",13,13.43
+"2017-01-01","W.P. Labuan","Syphillis",12,12.12
+"2018-01-01","W.P. Labuan","Syphillis",28,27.89
+"2019-01-01","W.P. Labuan","Syphillis",9,9.06
+"2020-01-01","W.P. Labuan","Syphillis",4,4.03
+"2021-01-01","W.P. Labuan","Syphillis",2,2
+"2022-01-01","W.P. Labuan","Syphillis",14,14.46

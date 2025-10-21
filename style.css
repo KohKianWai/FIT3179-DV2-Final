@@ -1,0 +1,210 @@
+body{
+    font-family: "Open Sans", sans-serif;
+}
+
+p{
+    font-size: 14px;
+    line-height: 1.35;
+    font-weight: 350;
+    text-align: justify;
+}
+
+a {
+  color: inherit;      
+  text-decoration: none; 
+}
+
+#metadata{
+    color: grey;
+    line-height: 0.6;
+}
+
+#metadata p{
+    font-size: 10px;
+    margin: 4px 0;
+}
+
+.page {
+    width: 900px;
+    background-color:#faf8f3;
+    margin: auto;
+    padding: 50px;
+    padding-top: 35px;
+}
+
+.pure-g{
+    margin-bottom: 70px;
+}
+
+.annotations{
+    position: absolute;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: none;
+    font-size: 11px;
+    font-weight: 400;
+    color: black;
+    pointer-events: none;
+}
+
+#map-1{
+    top: 493px;        
+    left: 300px;
+}
+
+#map-2{
+    top: 290px;        
+    left: 480px;
+}
+
+.line{
+    position: absolute;  
+    width: 1.5px; 
+    background: rgba(0, 0, 0, 0.6);
+    transform-origin: top;
+    pointer-events: none;
+}
+
+#line-map-1 {
+    top: 428px;      
+    left: 390px;   
+    height: 70px;
+    transform: rotate(20deg);
+}
+
+#line-map-2 {
+    top: 320px;      
+    left: 480px;   
+    height: 52px;
+    transform: rotate(40deg);
+}
+
+#death{
+    top: 875px;
+    left: 500px
+}
+
+#death-line{
+    top: 910px;
+    left: 590px;
+    height: 120px;
+    transform: rotate(310deg);
+}
+
+#symptoms{
+    top: 1810px;
+    left: 970px;
+}
+
+#symptom-line{
+    top: 1845px;
+    left: 980px;
+    height: 70px;
+    transform: rotate(40deg);
+}
+
+.bold{
+    font-weight: bold;
+    font-size: medium;
+}
+
+.dengue{
+    color: #377eb8;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.malaria{
+    color: #984ea3;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.cholera{
+    color: #666666;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.typhoid{
+    color: #4daf4a;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.gonorrhea{
+    color: #f781bf;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.syphilis{
+    color: #a65628;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.hiv{
+    color: #fdb462;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.aids{
+    color: #17becf;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.tuberculosis{
+    color: #e41a1c;
+    font-weight: bold;
+    font-size: medium;
+}
+
+
+
+.description-left{
+    padding-top: 75px;
+    padding-right: 35px;
+}
+
+.description-right{
+    padding-top: 60px;
+    padding-left: 20px;
+}
+
+.full-description-left{
+    padding-right: 20px;
+}
+
+.full-description-right{
+    padding-left: 20px;
+}
+
+#topic {
+    background-color: blanchedalmond;
+    text-align: center;
+}
+
+#title {
+    font-family: "PT Serif", serif;
+}
+
+#subtitle {
+    font-size: 16px;
+    font-weight: 500;
+    color:grey;
+}
+
+#hierarchy{
+    font-family: "PT Serif", serif;
+    font-size: 24px;
+    text-align: center;
+}
+
+#choropleth_map{
+    position: relative;
+}

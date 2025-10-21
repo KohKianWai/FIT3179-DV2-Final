@@ -1,0 +1,111 @@
+"Year","Type","Cases"
+2000,"Food poisoning",8129
+2000,"Tuberculosis",15057
+2000,"Dengue",6715
+2000,"Malaria",12705
+2000,"H.I.V",4958
+2001,"Food poisoning",7137
+2001,"Tuberculosis",14830
+2001,"Dengue",15446
+2001,"Malaria",12780
+2001,"H.I.V",5938
+2002,"Food poisoning",7023
+2002,"Tuberculosis",14372
+2002,"Dengue",15493
+2002,"Malaria",11016
+2002,"H.I.V",7445
+2003,"Food poisoning",6624
+2003,"Tuberculosis",15853
+2003,"Dengue",14761
+2003,"Malaria",6331
+2003,"H.I.V",6756
+2004,"Food poisoning",5957
+2004,"Tuberculosis",15429
+2004,"Dengue",12755
+2004,"Malaria",6154
+2004,"H.I.V",6427
+2005,"Food poisoning",4641
+2005,"Tuberculosis",15991
+2005,"Dengue",15862
+2005,"Malaria",5569
+2005,"H.I.V",6120
+2006,"Food poisoning",6938
+2006,"Tuberculosis",16665
+2006,"Dengue",17147
+2006,"Malaria",5294
+2006,"H.I.V",5830
+2007,"Food poisoning",14455
+2007,"Tuberculosis",16918
+2007,"Dengue",23310
+2007,"Malaria",5456
+2007,"H.I.V",4577
+2008,"Food poisoning",17322
+2008,"Tuberculosis",17496
+2008,"Dengue",46517
+2008,"Malaria",7390
+2008,"H.I.V",3692
+2009,"Food poisoning",10238
+2009,"Tuberculosis",18102
+2009,"Dengue",38749
+2009,"Malaria",7010
+2009,"H.I.V",3080
+2010,"Food poisoning",12519
+2010,"Tuberculosis",19337
+2010,"Dengue",42140
+2010,"Malaria",6650
+2010,"H.I.V",3652
+2011,"Food poisoning",16292
+2011,"Tuberculosis",20666
+2011,"Dengue",18466
+2011,"Malaria",5306
+2011,"H.I.V",3479
+2012,"Food poisoning",13182
+2012,"Tuberculosis",22710
+2012,"Dengue",21181
+2012,"Malaria",4725
+2012,"H.I.V",3438
+2013,"Food poisoning",14202
+2013,"Tuberculosis",23262
+2013,"Dengue",42572
+2013,"Malaria",3850
+2013,"H.I.V",3393
+2014,"Food poisoning",17651
+2014,"Tuberculosis",24711
+2014,"Dengue",107597
+2014,"Malaria",3923
+2014,"H.I.V",3517
+2015,"Food poisoning",14433
+2015,"Tuberculosis",24220
+2015,"Dengue",119796
+2015,"Malaria",2311
+2015,"H.I.V",3330
+2016,"Food poisoning",17480
+2016,"Tuberculosis",25739
+2016,"Dengue",100722
+2016,"Malaria",2302
+2016,"H.I.V",3397
+2017,"Food poisoning",13686
+2017,"Tuberculosis",26168
+2017,"Dengue",83443
+2017,"Malaria",4114
+2017,"H.I.V",3347
+2018,"Food poisoning",15023
+2018,"Tuberculosis",25837
+2018,"Dengue",80210
+2018,"Malaria",4630
+2018,"H.I.V",78
+2019,"Food poisoning",16583
+2019,"Tuberculosis",26352
+2019,"Dengue",129578
+2019,"Malaria",3941
+2019,"H.I.V",3564
+2020,"Food poisoning",9425
+2020,"Tuberculosis",23644
+2020,"Dengue",89960
+2020,"Malaria",2839
+2020,"H.I.V",3146
+2021,"Food poisoning",6007
+2021,"Tuberculosis",21727
+2021,"Dengue",26301
+2021,"Malaria",3688
+2021,"H.I.V",2760

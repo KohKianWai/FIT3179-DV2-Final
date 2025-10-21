@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Death Rates of Communicable Diseases (2000-2014)",
+    "anchor": "middle",
+    "font": "PT Serif",
+    "fontSize": 18,
+    "fontWeight": "bold",
+    "subtitle": "Click on a legend to highlight diseases",
+    "subtitleFontSize": 14,
+    "subtitleFontStyle": "italic",
+    "subtitleColor": "gray"
+  },
+  "width": 350,
+  "height": 300,
+  "background": "#faf8f3",
+  "layer": [
+    {
+      "data": { "url": "data/Diseases_death_rate.csv" },
+      "transform": [{ "filter": "datum.Diseases != 'Tuberculosis'" }],
+      "params": [
+        {
+          "name": "disease_highlight",
+          "select": {
+            "type": "point",
+            "fields": ["Diseases"],
+            "on": "click",
+            "clear": "mouseup"
+          },
+          "bind": "legend"
+        }
+      ],
+      "mark": { "type": "line", "point": true },
+      "encoding": {
+        "x": { "field": "Year", "type": "temporal" },
+        "y": {
+          "field": "Death_rate",
+          "type": "quantitative",
+          "scale": { "domain": [0, 1] },
+          "title": "Death Rate (per 100,000)"
+        },
+        "color": {
+          "field": "Diseases",
+          "legend": {
+            "title": "Diseases Type",
+            "orient": "none",
+            "direction": "vertical",
+            "legendX": 20,
+            "legendY": 10
+          },
+          "type": "nominal",
+          "scale": {
+            "domain": ["Cholera", "Dengue", "Malaria", "Typhoid"],
+            "range": ["#666666", "#377eb8", "#984ea3", "#4daf4a"]
+          }
+        },
+        "opacity": {
+          "condition": { "param": "disease_highlight", "value": 1 },
+          "value": 0.15
+        },
+        "tooltip": [
+          {
+            "field": "Diseases",
+            "type": "nominal",
+            "title": "Disease Type"
+          },
+          {
+            "field": "Year",
+            "type": "temporal",
+            "timeUnit": "year",
+            "title": "Year"
+          },
+          {
+            "field": "Death_rate",
+            "type": "quantitative",
+            "title": "Death Rate (per 100,000)"
+          }
+        ]
+      }
+    }
+  ]
+}

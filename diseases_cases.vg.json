@@ -1,0 +1,109 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": { "url": "data/diseases_cases.csv" },
+  "background": "#faf8f3",
+  "padding": { "bottom": 20 },
+  "title": {
+    "text": "Reported Cases of Major Communicable Diseases in Malaysia (2000-2021)",
+    "font": "PT Serif",
+    "anchor": "middle",
+    "fontSize": 18
+  },
+  "vconcat": [
+    {
+      "width": 825,
+      "height": 400,
+      "transform": [
+        { "filter": "datum.Type != 'Food poisoning'" },
+        {
+          "calculate": "indexof(['Dengue', 'Tuberculosis','Malaria','H.I.V'], datum.Type)",
+          "as": "order_index"
+        },
+        {
+          "stack": "Cases",
+          "groupby": ["Year"],
+          "sort": [{ "field": "order_index", "order": "ascending" }],
+          "as": ["y0", "y1"]
+        }
+      ],
+      "layer": [
+        {
+          "mark": { "type": "area" },
+          "encoding": {
+            "x": {
+              "field": "Year",
+              "type": "temporal",
+              "axis": { "title": "" },
+              "scale": { "domain": { "param": "brush" } }
+            },
+            "y": {
+              "field": "y1",
+              "type": "quantitative",
+              "title": "Number of Cases"
+            },
+            "y2": { "field": "y0" },
+            "color": {
+              "field": "Type",
+              "type": "nominal",
+              "legend": {
+                "title": "Diseases Type",
+                "orient": "none",
+                "direction": "vertical",
+                "legendX": 25,
+                "legendY": 15
+              },
+              "scale": {
+                "domain": ["Dengue", "Tuberculosis", "Malaria", "H.I.V"],
+                "range": ["#377eb8", "#e41a1c", "#984ea3", "#fdb462"]
+              }
+            },
+            "tooltip": [
+              { "field": "Type", "type": "nominal", "title": "Disease Type" },
+              {
+                "field": "Year",
+                "type": "temporal",
+                "timeUnit": "year",
+                "title": "Year"
+              },
+              {
+                "field": "Cases",
+                "type": "quantitative",
+                "format": ",",
+                "title": "Cases"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "width": 825,
+      "height": 60,
+      "title": {
+        "text": "Use this line chart to filter out the data based on time",
+        "fontSize": 12
+      },
+      "transform": [
+        {
+          "aggregate": [{ "op": "sum", "field": "Cases", "as": "Total_Cases" }],
+          "groupby": ["Year"]
+        }
+      ],
+      "params": [
+        {
+          "name": "brush",
+          "select": { "type": "interval", "encodings": ["x"] }
+        }
+      ],
+      "mark": "line",
+      "encoding": {
+        "x": { "field": "Year", "type": "temporal" },
+        "y": {
+          "field": "Total_Cases",
+          "type": "quantitative",
+          "title": "Number of Cases"
+        }
+      }
+    }
+  ]
+}
